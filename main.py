@@ -8,7 +8,7 @@ import numpy as np
 from src.config import Config, load_config
 from src.utils import set_seed, Normalizer
 from src.models import VectorFieldNet, EnergyNet, ProxyLoss, generate_trajectory
-from src.flow import train_cfm_step,train_cfm, inference_ode
+from src.flow import train_cfm_step, inference_ode
 import time
 import os
 
@@ -118,7 +118,7 @@ def main():
     
     # 预先准备好全量索引
     all_indices = torch.arange(X_train_tensor.shape[0], device=device)
-    top_k_indices = torch.argsort(y_train_tensor.view(-1), descending=True)[:2000]
+    top_k_indices = torch.argsort(y_train_tensor.view(-1), descending=True)[:Config.PROXY_NUM_POINTS]
 
     # 3. 初始化 Rank-Conditioned EBM 代理模型
     input_dim = X_train_norm.shape[1]

@@ -4,735 +4,1035 @@ nohup: 忽略输入
 Loading task: DKittyMorphology-Exact-v0...
 [数据编码] 连续任务：直接使用原始数据
 === Training: Rank-Conditioned EBM Proxy (200 Epochs) ===
-[Proxy] Epoch 2/200 | Loss: 24.4399 | EBM: 23.0500 | Rank: 0.4422 | Smooth: 0.0344
-[Proxy] Epoch 4/200 | Loss: 22.2932 | EBM: 22.3863 | Rank: 0.2194 | Smooth: 0.0727
-[Proxy] Epoch 6/200 | Loss: 21.3931 | EBM: 18.9992 | Rank: 0.3979 | Smooth: 0.0865
-[Proxy] Epoch 8/200 | Loss: 20.8443 | EBM: 20.2544 | Rank: 1.3360 | Smooth: 0.0924
-[Proxy] Epoch 10/200 | Loss: 20.4122 | EBM: 18.3407 | Rank: 0.6954 | Smooth: 0.0820
-[Proxy] Epoch 12/200 | Loss: 20.0091 | EBM: 21.1856 | Rank: 0.4444 | Smooth: 0.0822
-[Proxy] Epoch 14/200 | Loss: 19.6984 | EBM: 18.3498 | Rank: 0.8394 | Smooth: 0.0838
-[Proxy] Epoch 16/200 | Loss: 19.4357 | EBM: 17.2059 | Rank: 0.4904 | Smooth: 0.0898
-[Proxy] Epoch 18/200 | Loss: 19.1587 | EBM: 17.3849 | Rank: 0.2286 | Smooth: 0.0936
-[Proxy] Epoch 20/200 | Loss: 18.9173 | EBM: 16.7096 | Rank: 0.2880 | Smooth: 0.0820
-[Proxy] Epoch 22/200 | Loss: 19.0036 | EBM: 18.4289 | Rank: 0.8121 | Smooth: 0.1514
-[Proxy] Epoch 24/200 | Loss: 18.6379 | EBM: 16.5498 | Rank: 0.2550 | Smooth: 0.0871
-[Proxy] Epoch 26/200 | Loss: 18.5870 | EBM: 16.2936 | Rank: 0.3916 | Smooth: 0.0743
-[Proxy] Epoch 28/200 | Loss: 18.5043 | EBM: 18.3403 | Rank: 0.4373 | Smooth: 0.1043
-[Proxy] Epoch 30/200 | Loss: 18.4590 | EBM: 17.6811 | Rank: 0.4828 | Smooth: 0.1627
-[Proxy] Epoch 32/200 | Loss: 18.5283 | EBM: 17.9963 | Rank: 0.5983 | Smooth: 0.0992
-[Proxy] Epoch 34/200 | Loss: 18.4243 | EBM: 18.3387 | Rank: 0.4739 | Smooth: 0.0690
-[Proxy] Epoch 36/200 | Loss: 18.2083 | EBM: 17.6303 | Rank: 0.4499 | Smooth: 0.1807
-[Proxy] Epoch 38/200 | Loss: 18.1222 | EBM: 18.8837 | Rank: 0.6543 | Smooth: 0.0950
-[Proxy] Epoch 40/200 | Loss: 17.9945 | EBM: 17.1887 | Rank: 0.5194 | Smooth: 0.0785
-[Proxy] Epoch 42/200 | Loss: 18.0366 | EBM: 18.0059 | Rank: 0.8972 | Smooth: 0.1259
-[Proxy] Epoch 44/200 | Loss: 17.8720 | EBM: 15.8172 | Rank: 0.2151 | Smooth: 0.1009
-[Proxy] Epoch 46/200 | Loss: 17.9877 | EBM: 17.4443 | Rank: 0.3243 | Smooth: 0.1796
-[Proxy] Epoch 48/200 | Loss: 17.8397 | EBM: 16.9724 | Rank: 0.3681 | Smooth: 0.1132
-[Proxy] Epoch 50/200 | Loss: 17.8110 | EBM: 16.3844 | Rank: 0.2997 | Smooth: 0.1476
-[Proxy] Epoch 52/200 | Loss: 17.7560 | EBM: 17.5795 | Rank: 0.6325 | Smooth: 0.0875
-[Proxy] Epoch 54/200 | Loss: 17.6720 | EBM: 17.2009 | Rank: 0.1832 | Smooth: 0.1089
-[Proxy] Epoch 56/200 | Loss: 17.6228 | EBM: 17.5353 | Rank: 0.3149 | Smooth: 0.1548
-[Proxy] Epoch 58/200 | Loss: 17.7149 | EBM: 16.8747 | Rank: 0.7515 | Smooth: 0.1252
-[Proxy] Epoch 60/200 | Loss: 17.5576 | EBM: 16.9637 | Rank: 0.2421 | Smooth: 0.0574
-[Proxy] Epoch 62/200 | Loss: 17.5350 | EBM: 15.8558 | Rank: 0.3167 | Smooth: 0.1204
-[Proxy] Epoch 64/200 | Loss: 17.5103 | EBM: 16.5522 | Rank: 0.6674 | Smooth: 0.0616
-[Proxy] Epoch 66/200 | Loss: 17.4738 | EBM: 17.3045 | Rank: 0.4297 | Smooth: 0.0854
-[Proxy] Epoch 68/200 | Loss: 17.4431 | EBM: 17.3490 | Rank: 0.3828 | Smooth: 0.1947
-[Proxy] Epoch 70/200 | Loss: 17.4012 | EBM: 16.8661 | Rank: 0.2400 | Smooth: 0.0542
-[Proxy] Epoch 72/200 | Loss: 17.4997 | EBM: 16.3159 | Rank: 1.0731 | Smooth: 0.0996
-[Proxy] Epoch 74/200 | Loss: 17.3854 | EBM: 15.1822 | Rank: 0.2633 | Smooth: 0.1401
-[Proxy] Epoch 76/200 | Loss: 17.2970 | EBM: 16.7868 | Rank: 0.2281 | Smooth: 0.0574
-[Proxy] Epoch 78/200 | Loss: 17.3498 | EBM: 17.6274 | Rank: 0.1734 | Smooth: 0.0655
-[Proxy] Epoch 80/200 | Loss: 17.2590 | EBM: 15.7014 | Rank: 0.3385 | Smooth: 0.1063
-[Proxy] Epoch 82/200 | Loss: 17.1723 | EBM: 16.2429 | Rank: 0.2521 | Smooth: 0.0885
-[Proxy] Epoch 84/200 | Loss: 17.1510 | EBM: 15.0652 | Rank: 0.4755 | Smooth: 0.0613
-[Proxy] Epoch 86/200 | Loss: 17.1447 | EBM: 16.2446 | Rank: 0.2080 | Smooth: 0.1283
-[Proxy] Epoch 88/200 | Loss: 17.1412 | EBM: 16.1928 | Rank: 0.3036 | Smooth: 0.0930
-[Proxy] Epoch 90/200 | Loss: 17.1658 | EBM: 17.0174 | Rank: 0.5070 | Smooth: 0.1316
-[Proxy] Epoch 92/200 | Loss: 17.1693 | EBM: 15.8714 | Rank: 0.3469 | Smooth: 0.0622
-[Proxy] Epoch 94/200 | Loss: 17.0612 | EBM: 15.3766 | Rank: 0.3410 | Smooth: 0.0662
-[Proxy] Epoch 96/200 | Loss: 17.0183 | EBM: 15.0458 | Rank: 0.2139 | Smooth: 0.0284
-[Proxy] Epoch 98/200 | Loss: 17.0267 | EBM: 16.1621 | Rank: 0.2517 | Smooth: 0.0575
-[Proxy] Epoch 100/200 | Loss: 16.9572 | EBM: 16.1112 | Rank: 0.4408 | Smooth: 0.1291
-[Proxy] Epoch 102/200 | Loss: 16.9666 | EBM: 15.6869 | Rank: 0.2642 | Smooth: 0.1139
-[Proxy] Epoch 104/200 | Loss: 16.9719 | EBM: 17.0308 | Rank: 0.2467 | Smooth: 0.0537
-[Proxy] Epoch 106/200 | Loss: 16.8789 | EBM: 17.1366 | Rank: 0.4360 | Smooth: 0.2008
-[Proxy] Epoch 108/200 | Loss: 16.8521 | EBM: 16.8188 | Rank: 0.2685 | Smooth: 0.2378
-[Proxy] Epoch 110/200 | Loss: 16.8650 | EBM: 16.1753 | Rank: 0.3815 | Smooth: 0.0600
-[Proxy] Epoch 112/200 | Loss: 16.8457 | EBM: 16.7567 | Rank: 0.1839 | Smooth: 0.0645
-[Proxy] Epoch 114/200 | Loss: 16.7620 | EBM: 15.7449 | Rank: 0.3282 | Smooth: 0.1324
-[Proxy] Epoch 116/200 | Loss: 16.7619 | EBM: 15.5729 | Rank: 0.2510 | Smooth: 0.0588
-[Proxy] Epoch 118/200 | Loss: 16.7592 | EBM: 17.2391 | Rank: 0.4864 | Smooth: 0.1231
-[Proxy] Epoch 120/200 | Loss: 16.7175 | EBM: 17.5010 | Rank: 0.2854 | Smooth: 0.1084
-[Proxy] Epoch 122/200 | Loss: 16.7312 | EBM: 15.8174 | Rank: 0.1976 | Smooth: 0.0664
-[Proxy] Epoch 124/200 | Loss: 16.6298 | EBM: 16.1128 | Rank: 0.3601 | Smooth: 0.1758
-[Proxy] Epoch 126/200 | Loss: 16.6506 | EBM: 15.5936 | Rank: 0.4158 | Smooth: 0.0448
-[Proxy] Epoch 128/200 | Loss: 16.5693 | EBM: 15.4369 | Rank: 0.3815 | Smooth: 0.2393
-[Proxy] Epoch 130/200 | Loss: 16.6405 | EBM: 16.7146 | Rank: 0.5947 | Smooth: 0.0934
-[Proxy] Epoch 132/200 | Loss: 16.5437 | EBM: 15.2969 | Rank: 0.4580 | Smooth: 0.1442
-[Proxy] Epoch 134/200 | Loss: 16.5153 | EBM: 15.1776 | Rank: 0.3562 | Smooth: 0.1115
-[Proxy] Epoch 136/200 | Loss: 16.5204 | EBM: 15.0516 | Rank: 0.3288 | Smooth: 0.1453
-[Proxy] Epoch 138/200 | Loss: 16.4577 | EBM: 15.7144 | Rank: 0.2437 | Smooth: 0.1154
-[Proxy] Epoch 140/200 | Loss: 16.4463 | EBM: 16.4458 | Rank: 0.4064 | Smooth: 0.1723
-[Proxy] Epoch 142/200 | Loss: 16.4349 | EBM: 16.8769 | Rank: 0.3552 | Smooth: 0.1715
-[Proxy] Epoch 144/200 | Loss: 16.5082 | EBM: 16.5457 | Rank: 0.2867 | Smooth: 0.1281
-[Proxy] Epoch 146/200 | Loss: 16.4499 | EBM: 16.5153 | Rank: 0.2520 | Smooth: 0.1259
-[Proxy] Epoch 148/200 | Loss: 16.3557 | EBM: 14.4218 | Rank: 0.2544 | Smooth: 0.0364
-[Proxy] Epoch 150/200 | Loss: 16.3362 | EBM: 14.7037 | Rank: 0.3089 | Smooth: 0.0852
-[Proxy] Epoch 152/200 | Loss: 16.3275 | EBM: 15.7559 | Rank: 0.2894 | Smooth: 0.1621
-[Proxy] Epoch 154/200 | Loss: 16.3286 | EBM: 15.1092 | Rank: 0.3580 | Smooth: 0.0838
-[Proxy] Epoch 156/200 | Loss: 16.2618 | EBM: 16.8419 | Rank: 0.2028 | Smooth: 0.1159
-[Proxy] Epoch 158/200 | Loss: 16.2428 | EBM: 16.2317 | Rank: 0.2687 | Smooth: 0.1785
-[Proxy] Epoch 160/200 | Loss: 16.2408 | EBM: 14.3722 | Rank: 0.2472 | Smooth: 0.2640
-[Proxy] Epoch 162/200 | Loss: 16.2777 | EBM: 17.2597 | Rank: 0.2748 | Smooth: 0.2735
-[Proxy] Epoch 164/200 | Loss: 16.2023 | EBM: 14.5632 | Rank: 0.2124 | Smooth: 0.0937
-[Proxy] Epoch 166/200 | Loss: 16.1724 | EBM: 15.4514 | Rank: 0.2730 | Smooth: 0.1237
-[Proxy] Epoch 168/200 | Loss: 16.1308 | EBM: 15.1168 | Rank: 0.2807 | Smooth: 0.1230
-[Proxy] Epoch 170/200 | Loss: 16.1525 | EBM: 17.3653 | Rank: 0.2784 | Smooth: 0.1496
-[Proxy] Epoch 172/200 | Loss: 16.0776 | EBM: 14.2567 | Rank: 0.2882 | Smooth: 0.1484
-[Proxy] Epoch 174/200 | Loss: 16.0905 | EBM: 16.0975 | Rank: 0.2115 | Smooth: 0.1415
-[Proxy] Epoch 176/200 | Loss: 15.9809 | EBM: 14.7725 | Rank: 0.3052 | Smooth: 0.0905
-[Proxy] Epoch 178/200 | Loss: 16.0790 | EBM: 16.4228 | Rank: 0.2456 | Smooth: 0.2945
-[Proxy] Epoch 180/200 | Loss: 15.9732 | EBM: 15.7172 | Rank: 0.1939 | Smooth: 0.1638
-[Proxy] Epoch 182/200 | Loss: 15.9802 | EBM: 15.4822 | Rank: 0.2082 | Smooth: 0.1430
-[Proxy] Epoch 184/200 | Loss: 15.9275 | EBM: 15.7777 | Rank: 0.1847 | Smooth: 0.1589
-[Proxy] Epoch 186/200 | Loss: 15.9928 | EBM: 16.6252 | Rank: 0.2117 | Smooth: 0.1326
-[Proxy] Epoch 188/200 | Loss: 15.9238 | EBM: 14.9369 | Rank: 0.2580 | Smooth: 0.0940
-[Proxy] Epoch 190/200 | Loss: 15.9632 | EBM: 16.1771 | Rank: 0.2826 | Smooth: 0.1036
-[Proxy] Epoch 192/200 | Loss: 15.8384 | EBM: 14.8703 | Rank: 0.2309 | Smooth: 0.1789
-[Proxy] Epoch 194/200 | Loss: 15.9097 | EBM: 15.4268 | Rank: 0.1987 | Smooth: 0.1018
-[Proxy] Epoch 196/200 | Loss: 15.8674 | EBM: 14.8023 | Rank: 0.2267 | Smooth: 0.1579
-[Proxy] Epoch 198/200 | Loss: 15.8297 | EBM: 14.9137 | Rank: 0.2074 | Smooth: 0.1091
-[Proxy] Epoch 200/200 | Loss: 15.8724 | EBM: 16.0546 | Rank: 0.3983 | Smooth: 0.1614
+[Proxy] Epoch 2/200 | Loss: 13.0140 | EBM: 24.7151 | Rank: 0.2810 | Smooth: 0.0025
+[Proxy] Epoch 4/200 | Loss: 12.1712 | EBM: 23.7274 | Rank: 0.3321 | Smooth: 0.0275
+[Proxy] Epoch 6/200 | Loss: 11.4918 | EBM: 19.7790 | Rank: 0.3514 | Smooth: 0.0410
+[Proxy] Epoch 8/200 | Loss: 11.1832 | EBM: 20.8692 | Rank: 0.4530 | Smooth: 0.0324
+[Proxy] Epoch 10/200 | Loss: 10.9539 | EBM: 18.7029 | Rank: 0.7699 | Smooth: 0.0907
+[Proxy] Epoch 12/200 | Loss: 10.7860 | EBM: 21.7263 | Rank: 0.4582 | Smooth: 0.0566
+[Proxy] Epoch 14/200 | Loss: 10.5793 | EBM: 19.0928 | Rank: 0.2964 | Smooth: 0.0693
+[Proxy] Epoch 16/200 | Loss: 10.5222 | EBM: 17.6629 | Rank: 0.4517 | Smooth: 0.0864
+[Proxy] Epoch 18/200 | Loss: 10.3181 | EBM: 18.1090 | Rank: 0.3115 | Smooth: 0.0421
+[Proxy] Epoch 20/200 | Loss: 10.2208 | EBM: 17.9126 | Rank: 0.2682 | Smooth: 0.0503
+[Proxy] Epoch 22/200 | Loss: 10.1593 | EBM: 19.0513 | Rank: 0.2759 | Smooth: 0.0652
+[Proxy] Epoch 24/200 | Loss: 10.0206 | EBM: 17.2451 | Rank: 0.2744 | Smooth: 0.0445
+[Proxy] Epoch 26/200 | Loss: 9.9173 | EBM: 17.5956 | Rank: 0.2084 | Smooth: 0.0318
+[Proxy] Epoch 28/200 | Loss: 9.9215 | EBM: 18.8428 | Rank: 0.3790 | Smooth: 0.0827
+[Proxy] Epoch 30/200 | Loss: 9.8233 | EBM: 18.0370 | Rank: 0.3909 | Smooth: 0.0693
+[Proxy] Epoch 32/200 | Loss: 9.8181 | EBM: 19.0455 | Rank: 0.5406 | Smooth: 0.1040
+[Proxy] Epoch 34/200 | Loss: 9.7092 | EBM: 18.7885 | Rank: 0.4771 | Smooth: 0.0631
+[Proxy] Epoch 36/200 | Loss: 9.6840 | EBM: 18.6328 | Rank: 0.2720 | Smooth: 0.0358
+[Proxy] Epoch 38/200 | Loss: 9.6489 | EBM: 19.3870 | Rank: 0.4888 | Smooth: 0.0585
+[Proxy] Epoch 40/200 | Loss: 9.6191 | EBM: 17.6844 | Rank: 0.5093 | Smooth: 0.1359
+[Proxy] Epoch 42/200 | Loss: 9.5411 | EBM: 18.2581 | Rank: 0.5302 | Smooth: 0.0958
+[Proxy] Epoch 44/200 | Loss: 9.4091 | EBM: 16.0971 | Rank: 0.2564 | Smooth: 0.0806
+[Proxy] Epoch 46/200 | Loss: 9.4358 | EBM: 17.6875 | Rank: 0.2436 | Smooth: 0.1630
+[Proxy] Epoch 48/200 | Loss: 9.3990 | EBM: 17.2478 | Rank: 0.3904 | Smooth: 0.0770
+[Proxy] Epoch 50/200 | Loss: 9.3480 | EBM: 16.7180 | Rank: 0.2394 | Smooth: 0.1175
+[Proxy] Epoch 52/200 | Loss: 9.3089 | EBM: 17.8978 | Rank: 0.4532 | Smooth: 0.0814
+[Proxy] Epoch 54/200 | Loss: 9.3098 | EBM: 17.8161 | Rank: 0.2194 | Smooth: 0.1317
+[Proxy] Epoch 56/200 | Loss: 9.2192 | EBM: 17.7524 | Rank: 0.2894 | Smooth: 0.1153
+[Proxy] Epoch 58/200 | Loss: 9.2560 | EBM: 17.1742 | Rank: 0.3960 | Smooth: 0.1388
+[Proxy] Epoch 60/200 | Loss: 9.1924 | EBM: 17.1736 | Rank: 0.2629 | Smooth: 0.0270
+[Proxy] Epoch 62/200 | Loss: 9.1510 | EBM: 16.0101 | Rank: 0.3310 | Smooth: 0.1300
+[Proxy] Epoch 64/200 | Loss: 9.1643 | EBM: 17.0297 | Rank: 0.5341 | Smooth: 0.0310
+[Proxy] Epoch 66/200 | Loss: 9.1273 | EBM: 17.7052 | Rank: 0.3823 | Smooth: 0.0603
+[Proxy] Epoch 68/200 | Loss: 9.0946 | EBM: 17.5408 | Rank: 0.5552 | Smooth: 0.2080
+[Proxy] Epoch 70/200 | Loss: 9.0724 | EBM: 16.9828 | Rank: 0.3257 | Smooth: 0.1198
+[Proxy] Epoch 72/200 | Loss: 9.1097 | EBM: 16.4028 | Rank: 0.8326 | Smooth: 0.0656
+[Proxy] Epoch 74/200 | Loss: 9.0363 | EBM: 15.3654 | Rank: 0.2112 | Smooth: 0.1116
+[Proxy] Epoch 76/200 | Loss: 8.9875 | EBM: 16.8360 | Rank: 0.2334 | Smooth: 0.0411
+[Proxy] Epoch 78/200 | Loss: 8.9826 | EBM: 17.9709 | Rank: 0.1985 | Smooth: 0.0686
+[Proxy] Epoch 80/200 | Loss: 8.9259 | EBM: 15.5860 | Rank: 0.2797 | Smooth: 0.1097
+[Proxy] Epoch 82/200 | Loss: 8.9179 | EBM: 16.5740 | Rank: 0.2147 | Smooth: 0.1145
+[Proxy] Epoch 84/200 | Loss: 8.8536 | EBM: 15.2955 | Rank: 0.3800 | Smooth: 0.0756
+[Proxy] Epoch 86/200 | Loss: 8.8743 | EBM: 16.4505 | Rank: 0.1857 | Smooth: 0.0633
+[Proxy] Epoch 88/200 | Loss: 8.8602 | EBM: 16.4225 | Rank: 0.1808 | Smooth: 0.0798
+[Proxy] Epoch 90/200 | Loss: 8.8210 | EBM: 16.9641 | Rank: 0.3386 | Smooth: 0.0472
+[Proxy] Epoch 92/200 | Loss: 8.8544 | EBM: 15.8922 | Rank: 0.2455 | Smooth: 0.1370
+[Proxy] Epoch 94/200 | Loss: 8.8001 | EBM: 15.5282 | Rank: 0.3064 | Smooth: 0.0654
+[Proxy] Epoch 96/200 | Loss: 8.7723 | EBM: 15.2502 | Rank: 0.2139 | Smooth: 0.0381
+[Proxy] Epoch 98/200 | Loss: 8.7949 | EBM: 16.2839 | Rank: 0.2211 | Smooth: 0.1001
+[Proxy] Epoch 100/200 | Loss: 8.7205 | EBM: 16.2878 | Rank: 0.2952 | Smooth: 0.1435
+[Proxy] Epoch 102/200 | Loss: 8.7181 | EBM: 15.7555 | Rank: 0.1947 | Smooth: 0.1459
+[Proxy] Epoch 104/200 | Loss: 8.7312 | EBM: 16.8560 | Rank: 0.2721 | Smooth: 0.0874
+[Proxy] Epoch 106/200 | Loss: 8.6754 | EBM: 17.3529 | Rank: 0.3228 | Smooth: 0.1879
+[Proxy] Epoch 108/200 | Loss: 8.6408 | EBM: 16.8649 | Rank: 0.1842 | Smooth: 0.1973
+[Proxy] Epoch 110/200 | Loss: 8.6730 | EBM: 16.2979 | Rank: 0.2442 | Smooth: 0.0795
+[Proxy] Epoch 112/200 | Loss: 8.6598 | EBM: 16.8292 | Rank: 0.1782 | Smooth: 0.0542
+[Proxy] Epoch 114/200 | Loss: 8.6480 | EBM: 15.7150 | Rank: 0.4001 | Smooth: 0.1250
+[Proxy] Epoch 116/200 | Loss: 8.5940 | EBM: 15.3861 | Rank: 0.2103 | Smooth: 0.0892
+[Proxy] Epoch 118/200 | Loss: 8.6224 | EBM: 16.9916 | Rank: 0.3882 | Smooth: 0.1832
+[Proxy] Epoch 120/200 | Loss: 8.5995 | EBM: 17.3885 | Rank: 0.2633 | Smooth: 0.2327
+[Proxy] Epoch 122/200 | Loss: 8.5729 | EBM: 15.8415 | Rank: 0.1922 | Smooth: 0.1474
+[Proxy] Epoch 124/200 | Loss: 8.5266 | EBM: 16.3149 | Rank: 0.1780 | Smooth: 0.3317
+[Proxy] Epoch 126/200 | Loss: 8.5587 | EBM: 15.6148 | Rank: 0.4352 | Smooth: 0.0971
+[Proxy] Epoch 128/200 | Loss: 8.4935 | EBM: 15.4343 | Rank: 0.2240 | Smooth: 0.1672
+[Proxy] Epoch 130/200 | Loss: 8.5098 | EBM: 16.4743 | Rank: 0.4185 | Smooth: 0.1565
+[Proxy] Epoch 132/200 | Loss: 8.4652 | EBM: 15.1688 | Rank: 0.2391 | Smooth: 0.1539
+[Proxy] Epoch 134/200 | Loss: 8.4646 | EBM: 15.1634 | Rank: 0.2778 | Smooth: 0.1610
+[Proxy] Epoch 136/200 | Loss: 8.4636 | EBM: 14.7745 | Rank: 0.2412 | Smooth: 0.1779
+[Proxy] Epoch 138/200 | Loss: 8.4566 | EBM: 16.2608 | Rank: 0.2925 | Smooth: 0.2911
+[Proxy] Epoch 140/200 | Loss: 8.4224 | EBM: 17.2802 | Rank: 0.1686 | Smooth: 0.2799
+[Proxy] Epoch 142/200 | Loss: 8.4177 | EBM: 16.7102 | Rank: 0.4745 | Smooth: 0.1823
+[Proxy] Epoch 144/200 | Loss: 8.4244 | EBM: 16.5962 | Rank: 0.2247 | Smooth: 0.1162
+[Proxy] Epoch 146/200 | Loss: 8.3782 | EBM: 16.6771 | Rank: 0.2975 | Smooth: 0.1212
+[Proxy] Epoch 148/200 | Loss: 8.3718 | EBM: 14.5256 | Rank: 0.2451 | Smooth: 0.0509
+[Proxy] Epoch 150/200 | Loss: 8.3599 | EBM: 14.6877 | Rank: 0.2746 | Smooth: 0.1235
+[Proxy] Epoch 152/200 | Loss: 8.3652 | EBM: 15.9114 | Rank: 0.2058 | Smooth: 0.1225
+[Proxy] Epoch 154/200 | Loss: 8.3510 | EBM: 15.1518 | Rank: 0.1488 | Smooth: 0.1685
+[Proxy] Epoch 156/200 | Loss: 8.3091 | EBM: 16.6940 | Rank: 0.2006 | Smooth: 0.1274
+[Proxy] Epoch 158/200 | Loss: 8.2974 | EBM: 15.8679 | Rank: 0.1546 | Smooth: 0.2068
+[Proxy] Epoch 160/200 | Loss: 8.3067 | EBM: 14.6292 | Rank: 0.1446 | Smooth: 0.1361
+[Proxy] Epoch 162/200 | Loss: 8.3105 | EBM: 17.1964 | Rank: 0.2074 | Smooth: 0.1434
+[Proxy] Epoch 164/200 | Loss: 8.2684 | EBM: 14.2917 | Rank: 0.1775 | Smooth: 0.0615
+[Proxy] Epoch 166/200 | Loss: 8.3034 | EBM: 15.4757 | Rank: 0.2517 | Smooth: 0.2172
+[Proxy] Epoch 168/200 | Loss: 8.2406 | EBM: 15.1445 | Rank: 0.2073 | Smooth: 0.1424
+[Proxy] Epoch 170/200 | Loss: 8.2806 | EBM: 17.8388 | Rank: 0.2269 | Smooth: 0.2065
+[Proxy] Epoch 172/200 | Loss: 8.2497 | EBM: 14.3094 | Rank: 0.2658 | Smooth: 0.1528
+[Proxy] Epoch 174/200 | Loss: 8.2233 | EBM: 16.8565 | Rank: 0.1510 | Smooth: 0.0913
+[Proxy] Epoch 176/200 | Loss: 8.1702 | EBM: 14.8394 | Rank: 0.2264 | Smooth: 0.0938
+[Proxy] Epoch 178/200 | Loss: 8.1986 | EBM: 15.9791 | Rank: 0.1934 | Smooth: 0.1345
+[Proxy] Epoch 180/200 | Loss: 8.1648 | EBM: 15.9332 | Rank: 0.1587 | Smooth: 0.2763
+[Proxy] Epoch 182/200 | Loss: 8.1840 | EBM: 15.5814 | Rank: 0.1930 | Smooth: 0.1084
+[Proxy] Epoch 184/200 | Loss: 8.1476 | EBM: 15.9240 | Rank: 0.1727 | Smooth: 0.0711
+[Proxy] Epoch 186/200 | Loss: 8.1835 | EBM: 16.6652 | Rank: 0.1688 | Smooth: 0.1304
+[Proxy] Epoch 188/200 | Loss: 8.1568 | EBM: 15.2271 | Rank: 0.2236 | Smooth: 0.1593
+[Proxy] Epoch 190/200 | Loss: 8.1839 | EBM: 16.1509 | Rank: 0.2015 | Smooth: 0.1129
+[Proxy] Epoch 192/200 | Loss: 8.1171 | EBM: 14.6451 | Rank: 0.1901 | Smooth: 0.1085
+[Proxy] Epoch 194/200 | Loss: 8.1563 | EBM: 15.3814 | Rank: 0.1291 | Smooth: 0.1007
+[Proxy] Epoch 196/200 | Loss: 8.1252 | EBM: 14.8244 | Rank: 0.2111 | Smooth: 0.1859
+[Proxy] Epoch 198/200 | Loss: 8.1249 | EBM: 14.9830 | Rank: 0.1923 | Smooth: 0.1257
+[Proxy] Epoch 200/200 | Loss: 8.1134 | EBM: 16.0533 | Rank: 0.2006 | Smooth: 0.0960
 
 [Proxy Validation] Checking proxy model quality...
-  Spearman correlation (proxy vs true): 0.9490
+  Spearman correlation (proxy vs true): 0.9725
 
 [Proxy Validation] Checking proxy model quality...
-  Rank correlation: 0.9466 (closer to 1.0 is better)
-  Energy range: [-9.27, 8.22]
+  Rank correlation: 0.9678 (closer to 1.0 is better)
+  Energy range: [-7.93, 9.83]
   Y range: [-1.99, 0.93]
 === Training: Proxy Trajectory Sampling (100 Epochs) ===
-每个 Epoch 采样 2048 条代理轨迹用于 Flow Matching
+每个 Epoch 采样 8192 条代理轨迹用于 Flow Matching
 
 === Epoch 1/100 ===
-  [Rank Weight] Min: 0.1571 | Max: 3.1562
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
-Epoch 1/100 | Loss: 0.0002 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.766773 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3614
+  [Rank Weight] Min: 0.1572 | Max: 3.1569
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.91s | Epoch总计: 2.25s
+Epoch 1/100 | Loss: 0.1997 | Trajs: 8192
 
 === Epoch 2/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 2/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.730177 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3541
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.86s | Epoch总计: 2.20s
+Epoch 2/100 | Loss: 0.1926 | Trajs: 8192
 
 === Epoch 3/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
-Epoch 3/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.736050 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3731
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.18s
+Epoch 3/100 | Loss: 0.1867 | Trajs: 8192
 
 === Epoch 4/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 4/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.746190 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3648
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.17s
+Epoch 4/100 | Loss: 0.1825 | Trajs: 8192
 
 === Epoch 5/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
-Epoch 5/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.749732 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3658
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.18s
+Epoch 5/100 | Loss: 0.1780 | Trajs: 8192
 
 === Epoch 6/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
-Epoch 6/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.775744 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3662
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.18s
+Epoch 6/100 | Loss: 0.1738 | Trajs: 8192
 
 === Epoch 7/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 7/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.761596 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3521
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.17s
+Epoch 7/100 | Loss: 0.1710 | Trajs: 8192
 
 === Epoch 8/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 8/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.764753 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3651
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.17s
+Epoch 8/100 | Loss: 0.1674 | Trajs: 8192
 
 === Epoch 9/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 9/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.747852 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3594
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.18s
+Epoch 9/100 | Loss: 0.1634 | Trajs: 8192
 
 === Epoch 10/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 10/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.778201 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3711
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.18s
+Epoch 10/100 | Loss: 0.1596 | Trajs: 8192
   [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_10.pt
 
 === Epoch 11/100 ===
-  [Rank Weight] Min: 0.1571 | Max: 3.1562
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
-Epoch 11/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.770107 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3620
+  [Rank Weight] Min: 0.1572 | Max: 3.1569
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.18s
+Epoch 11/100 | Loss: 0.1586 | Trajs: 8192
 
 === Epoch 12/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 12/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.748703 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3616
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.18s
+Epoch 12/100 | Loss: 0.1567 | Trajs: 8192
 
 === Epoch 13/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
-Epoch 13/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.742142 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3576
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.18s
+Epoch 13/100 | Loss: 0.1534 | Trajs: 8192
 
 === Epoch 14/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
-Epoch 14/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.746733 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3734
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.17s
+Epoch 14/100 | Loss: 0.1505 | Trajs: 8192
 
 === Epoch 15/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
-Epoch 15/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.782084 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3653
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.86s | Epoch总计: 2.21s
+Epoch 15/100 | Loss: 0.1495 | Trajs: 8192
 
 === Epoch 16/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
-Epoch 16/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.732839 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3595
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.20s
+Epoch 16/100 | Loss: 0.1477 | Trajs: 8192
 
 === Epoch 17/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.19s | Epoch总计: 0.58s
-Epoch 17/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.762805 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3675
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.20s
+Epoch 17/100 | Loss: 0.1456 | Trajs: 8192
 
 === Epoch 18/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 18/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.781511 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3659
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.20s
+Epoch 18/100 | Loss: 0.1444 | Trajs: 8192
 
 === Epoch 19/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 19/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.754444 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3652
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.86s | Epoch总计: 2.20s
+Epoch 19/100 | Loss: 0.1440 | Trajs: 8192
 
 === Epoch 20/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 20/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.747174 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3607
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.88s | Epoch总计: 2.24s
+Epoch 20/100 | Loss: 0.1430 | Trajs: 8192
   [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_20.pt
 
 === Epoch 21/100 ===
-  [Rank Weight] Min: 0.1571 | Max: 3.1562
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 21/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.751887 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3698
+  [Rank Weight] Min: 0.1572 | Max: 3.1569
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.86s | Epoch总计: 2.21s
+Epoch 21/100 | Loss: 0.1412 | Trajs: 8192
 
 === Epoch 22/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 22/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.755885 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3576
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.86s | Epoch总计: 2.21s
+Epoch 22/100 | Loss: 0.1404 | Trajs: 8192
 
 === Epoch 23/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 23/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.758218 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3598
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.20s
+Epoch 23/100 | Loss: 0.1396 | Trajs: 8192
 
 === Epoch 24/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 24/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.752149 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3588
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.86s | Epoch总计: 2.21s
+Epoch 24/100 | Loss: 0.1387 | Trajs: 8192
 
 === Epoch 25/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.39s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 25/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.758635 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3630
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.20s
+Epoch 25/100 | Loss: 0.1371 | Trajs: 8192
 
 === Epoch 26/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 26/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.756132 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3558
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.86s | Epoch总计: 2.20s
+Epoch 26/100 | Loss: 0.1377 | Trajs: 8192
 
 === Epoch 27/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 27/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.760818 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3703
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.20s
+Epoch 27/100 | Loss: 0.1345 | Trajs: 8192
 
 === Epoch 28/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 28/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.767947 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3621
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.20s
+Epoch 28/100 | Loss: 0.1346 | Trajs: 8192
 
 === Epoch 29/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 29/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.748399 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3523
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.21s
+Epoch 29/100 | Loss: 0.1338 | Trajs: 8192
 
 === Epoch 30/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 30/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.754162 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3627
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.86s | Epoch总计: 2.21s
+Epoch 30/100 | Loss: 0.1326 | Trajs: 8192
   [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_30.pt
 
 === Epoch 31/100 ===
-  [Rank Weight] Min: 0.1571 | Max: 3.1562
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.48s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.69s
-Epoch 31/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.775653 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3619
+  [Rank Weight] Min: 0.1572 | Max: 3.1569
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.88s | Epoch总计: 2.23s
+Epoch 31/100 | Loss: 0.1322 | Trajs: 8192
 
 === Epoch 32/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 32/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.782058 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3721
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.87s | Epoch总计: 2.22s
+Epoch 32/100 | Loss: 0.1303 | Trajs: 8192
 
 === Epoch 33/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 33/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.754501 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3585
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.87s | Epoch总计: 2.22s
+Epoch 33/100 | Loss: 0.1317 | Trajs: 8192
 
 === Epoch 34/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 34/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.751810 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3631
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.20s
+Epoch 34/100 | Loss: 0.1313 | Trajs: 8192
 
 === Epoch 35/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 35/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.733437 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3639
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 35/100 | Loss: 0.1297 | Trajs: 8192
 
 === Epoch 36/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 36/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.740206 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3637
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.18s
+Epoch 36/100 | Loss: 0.1276 | Trajs: 8192
 
 === Epoch 37/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 37/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.790592 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3605
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.20s
+Epoch 37/100 | Loss: 0.1270 | Trajs: 8192
 
 === Epoch 38/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 38/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.768291 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3688
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.20s
+Epoch 38/100 | Loss: 0.1273 | Trajs: 8192
 
 === Epoch 39/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 39/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.755577 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3661
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.20s
+Epoch 39/100 | Loss: 0.1259 | Trajs: 8192
 
 === Epoch 40/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
-Epoch 40/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.778730 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3715
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.21s
+Epoch 40/100 | Loss: 0.1264 | Trajs: 8192
   [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_40.pt
 
 === Epoch 41/100 ===
-  [Rank Weight] Min: 0.1571 | Max: 3.1562
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 41/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.751731 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3652
+  [Rank Weight] Min: 0.1572 | Max: 3.1569
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.21s
+Epoch 41/100 | Loss: 0.1270 | Trajs: 8192
 
 === Epoch 42/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 42/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.753039 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3546
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.86s | Epoch总计: 2.21s
+Epoch 42/100 | Loss: 0.1260 | Trajs: 8192
 
 === Epoch 43/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 43/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.723108 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3589
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.86s | Epoch总计: 2.21s
+Epoch 43/100 | Loss: 0.1245 | Trajs: 8192
 
 === Epoch 44/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 44/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.781216 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3648
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.27s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.21s
+Epoch 44/100 | Loss: 0.1230 | Trajs: 8192
 
 === Epoch 45/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 45/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.770678 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3593
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.20s
+Epoch 45/100 | Loss: 0.1235 | Trajs: 8192
 
 === Epoch 46/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 46/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.768808 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3575
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 46/100 | Loss: 0.1225 | Trajs: 8192
 
 === Epoch 47/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 47/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.750719 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3723
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.21s
+Epoch 47/100 | Loss: 0.1236 | Trajs: 8192
 
 === Epoch 48/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 48/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.765086 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3645
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.19s
+Epoch 48/100 | Loss: 0.1233 | Trajs: 8192
 
 === Epoch 49/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 49/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.759701 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3635
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.81s | Epoch总计: 2.16s
+Epoch 49/100 | Loss: 0.1210 | Trajs: 8192
 
 === Epoch 50/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 50/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.752684 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3764
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.19s
+Epoch 50/100 | Loss: 0.1216 | Trajs: 8192
   [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_50.pt
 
 === Epoch 51/100 ===
-  [Rank Weight] Min: 0.1571 | Max: 3.1562
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 51/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.739957 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3543
+  [Rank Weight] Min: 0.1572 | Max: 3.1569
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 51/100 | Loss: 0.1202 | Trajs: 8192
 
 === Epoch 52/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 52/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.766540 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3626
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.19s
+Epoch 52/100 | Loss: 0.1215 | Trajs: 8192
 
 === Epoch 53/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 53/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.729835 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3563
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.19s
+Epoch 53/100 | Loss: 0.1218 | Trajs: 8192
 
 === Epoch 54/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 54/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.756901 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3605
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.19s
+Epoch 54/100 | Loss: 0.1201 | Trajs: 8192
 
 === Epoch 55/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 55/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.769094 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3705
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.19s
+Epoch 55/100 | Loss: 0.1189 | Trajs: 8192
 
 === Epoch 56/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 56/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.760284 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3701
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.20s
+Epoch 56/100 | Loss: 0.1188 | Trajs: 8192
 
 === Epoch 57/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 57/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.736628 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3617
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.18s
+Epoch 57/100 | Loss: 0.1199 | Trajs: 8192
 
 === Epoch 58/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 58/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.760054 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3650
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 58/100 | Loss: 0.1194 | Trajs: 8192
 
 === Epoch 59/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 59/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.742719 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3665
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 59/100 | Loss: 0.1168 | Trajs: 8192
 
 === Epoch 60/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 60/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.751943 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3600
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.20s
+Epoch 60/100 | Loss: 0.1182 | Trajs: 8192
   [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_60.pt
 
 === Epoch 61/100 ===
-  [Rank Weight] Min: 0.1571 | Max: 3.1562
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 61/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.777880 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3631
+  [Rank Weight] Min: 0.1572 | Max: 3.1569
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 61/100 | Loss: 0.1164 | Trajs: 8192
 
 === Epoch 62/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 62/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.779897 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3643
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 62/100 | Loss: 0.1154 | Trajs: 8192
 
 === Epoch 63/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 63/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.744078 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3489
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 63/100 | Loss: 0.1181 | Trajs: 8192
 
 === Epoch 64/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 64/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.762619 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3645
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.20s
+Epoch 64/100 | Loss: 0.1164 | Trajs: 8192
 
 === Epoch 65/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 65/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.754959 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3633
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.83s | Epoch总计: 2.19s
+Epoch 65/100 | Loss: 0.1158 | Trajs: 8192
 
 === Epoch 66/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 66/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.740270 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3642
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 66/100 | Loss: 0.1163 | Trajs: 8192
 
 === Epoch 67/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.19s | Epoch总计: 0.59s
-Epoch 67/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.741781 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3657
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 67/100 | Loss: 0.1163 | Trajs: 8192
 
 === Epoch 68/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 68/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.754398 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3573
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.20s
+Epoch 68/100 | Loss: 0.1170 | Trajs: 8192
 
 === Epoch 69/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 69/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.724581 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3616
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.20s
+Epoch 69/100 | Loss: 0.1141 | Trajs: 8192
 
 === Epoch 70/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 70/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.760300 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3597
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 70/100 | Loss: 0.1148 | Trajs: 8192
   [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_70.pt
 
 === Epoch 71/100 ===
-  [Rank Weight] Min: 0.1571 | Max: 3.1562
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 71/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.746187 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3688
+  [Rank Weight] Min: 0.1572 | Max: 3.1569
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.20s
+Epoch 71/100 | Loss: 0.1140 | Trajs: 8192
 
 === Epoch 72/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 72/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.741160 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3644
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.20s
+Epoch 72/100 | Loss: 0.1138 | Trajs: 8192
 
 === Epoch 73/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 73/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.769634 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3582
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 73/100 | Loss: 0.1139 | Trajs: 8192
 
 === Epoch 74/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.19s | Epoch总计: 0.59s
-Epoch 74/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.763992 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3599
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.20s
+Epoch 74/100 | Loss: 0.1149 | Trajs: 8192
 
 === Epoch 75/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 75/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.753370 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3574
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 75/100 | Loss: 0.1146 | Trajs: 8192
 
 === Epoch 76/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 76/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.753464 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3585
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.19s
+Epoch 76/100 | Loss: 0.1121 | Trajs: 8192
 
 === Epoch 77/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 77/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.766599 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3624
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.84s | Epoch总计: 2.20s
+Epoch 77/100 | Loss: 0.1143 | Trajs: 8192
 
 === Epoch 78/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 78/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.743373 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3660
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.85s | Epoch总计: 2.21s
+Epoch 78/100 | Loss: 0.1127 | Trajs: 8192
 
 === Epoch 79/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 79/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.777043 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3639
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.87s | Epoch总计: 2.22s
+Epoch 79/100 | Loss: 0.1134 | Trajs: 8192
 
 === Epoch 80/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 80/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.766976 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3652
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.86s | Epoch总计: 2.22s
+Epoch 80/100 | Loss: 0.1115 | Trajs: 8192
   [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_80.pt
 
 === Epoch 81/100 ===
-  [Rank Weight] Min: 0.1571 | Max: 3.1562
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.39s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.59s
-Epoch 81/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.755667 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3632
+  [Rank Weight] Min: 0.1572 | Max: 3.1569
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.87s | Epoch总计: 2.23s
+Epoch 81/100 | Loss: 0.1124 | Trajs: 8192
 
 === Epoch 82/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 82/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.745140 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3579
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.86s | Epoch总计: 2.22s
+Epoch 82/100 | Loss: 0.1119 | Trajs: 8192
 
 === Epoch 83/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 83/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.774656 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3641
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.87s | Epoch总计: 2.23s
+Epoch 83/100 | Loss: 0.1118 | Trajs: 8192
 
 === Epoch 84/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 84/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.753026 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3622
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.87s | Epoch总计: 2.23s
+Epoch 84/100 | Loss: 0.1119 | Trajs: 8192
 
 === Epoch 85/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 85/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.743330 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3648
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.86s | Epoch总计: 2.22s
+Epoch 85/100 | Loss: 0.1093 | Trajs: 8192
 
 === Epoch 86/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 86/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.736134 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3554
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.87s | Epoch总计: 2.23s
+Epoch 86/100 | Loss: 0.1111 | Trajs: 8192
 
 === Epoch 87/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 87/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.756384 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3635
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.88s | Epoch总计: 2.23s
+Epoch 87/100 | Loss: 0.1091 | Trajs: 8192
 
 === Epoch 88/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 88/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.749216 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3656
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.88s | Epoch总计: 2.23s
+Epoch 88/100 | Loss: 0.1096 | Trajs: 8192
 
 === Epoch 89/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.58s
-Epoch 89/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.774628 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3741
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.88s | Epoch总计: 2.24s
+Epoch 89/100 | Loss: 0.1089 | Trajs: 8192
 
 === Epoch 90/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
-Epoch 90/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.760274 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3626
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.89s | Epoch总计: 2.25s
+Epoch 90/100 | Loss: 0.1100 | Trajs: 8192
   [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_90.pt
 
 === Epoch 91/100 ===
-  [Rank Weight] Min: 0.1571 | Max: 3.1562
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.39s
-  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.58s
-Epoch 91/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.755978 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3602
+  [Rank Weight] Min: 0.1572 | Max: 3.1569
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.89s | Epoch总计: 2.25s
+Epoch 91/100 | Loss: 0.1107 | Trajs: 8192
 
 === Epoch 92/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
-Epoch 92/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.744312 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3596
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.89s | Epoch总计: 2.25s
+Epoch 92/100 | Loss: 0.1091 | Trajs: 8192
 
 === Epoch 93/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
-Epoch 93/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.763916 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3593
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.90s | Epoch总计: 2.25s
+Epoch 93/100 | Loss: 0.1082 | Trajs: 8192
 
 === Epoch 94/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
-Epoch 94/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.746415 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3611
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.89s | Epoch总计: 2.25s
+Epoch 94/100 | Loss: 0.1087 | Trajs: 8192
 
 === Epoch 95/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
-Epoch 95/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.740117 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3644
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.89s | Epoch总计: 2.25s
+Epoch 95/100 | Loss: 0.1085 | Trajs: 8192
 
 === Epoch 96/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
-Epoch 96/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.757890 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3701
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.89s | Epoch总计: 2.25s
+Epoch 96/100 | Loss: 0.1088 | Trajs: 8192
 
 === Epoch 97/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
-Epoch 97/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.752576 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3637
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.88s | Epoch总计: 2.24s
+Epoch 97/100 | Loss: 0.1084 | Trajs: 8192
 
 === Epoch 98/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
-Epoch 98/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.777800 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3695
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.88s | Epoch总计: 2.24s
+Epoch 98/100 | Loss: 0.1084 | Trajs: 8192
 
 === Epoch 99/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
-Epoch 99/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.751840 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3611
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.88s | Epoch总计: 2.23s
+Epoch 99/100 | Loss: 0.1073 | Trajs: 8192
 
 === Epoch 100/100 ===
-Generated 2048 trajectories from proxy
-  [⏱️ Time] 轨迹采样: 0.38s
-  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
-Epoch 100/100 | Loss: 0.0000 | Trajs: 2048
+  [Traj Debug] Start generating: Batch=8192, Steps=100, StepSize=0.05
+  [Traj Debug] Step 0 | Raw Grad Norm: 2.753011 | Actual Update Size: 0.050000
+  [Traj Debug] Final Avg Displacement: 2.3647
+Generated 8192 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 1.28s
+  [⏱️ Time] 训练: 0.88s | Epoch总计: 2.24s
+Epoch 100/100 | Loss: 0.1072 | Trajs: 8192
   [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_100.pt
 
 [💾 Final Model] Saved to checkpoints/cfm_model_final.pt
@@ -998,9 +1298,9 @@ WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initializ
 WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
 
 [Result] Final scores distribution (raw):
-  Max: 271.3703 | Mean: 200.5542
+  Max: 253.7171 | Mean: 156.5254
 ------------------------------------------------------------
-Normalized 100th Percentile (Max):      0.943064
-Normalized 80th Percentile:             0.889395
-Normalized 50th Percentile (Median):    0.883410
+Normalized 100th Percentile (Max):      0.928611
+Normalized 80th Percentile:             0.899169
+Normalized 50th Percentile (Median):    0.875915
 ------------------------------------------------------------

@@ -159,7 +159,7 @@ class ProxyLoss(nn.Module):
         )[0]
         smooth_loss = torch.mean((grad_delta - grad_x) ** 2)
 
-        total = ebm_loss + self.lambda_rank * rank_loss + self.lambda_smooth * smooth_loss
+        total = 0.5*ebm_loss + self.lambda_rank * rank_loss + self.lambda_smooth * smooth_loss
         return total, {
             "ebm": ebm_loss.detach(),
             "rank": rank_loss.detach(),
@@ -206,43 +206,61 @@ def generate_trajectory(
     x0: torch.Tensor,
     step_size: float = 0.05,
     num_steps: int = 50,
-    grad_clip: float = 1.0,
+    grad_clip: float = 1.0, # 这个参数在新逻辑里暂时没用，但保留接口以免报错
 ):
-    """
-    梯度上升轨迹生成: dx/dt = eta * ∇_x f_theta(x)
-    注意：在Rank-Conditioned EBM中，能量与reward同向（高reward -> 高能量）
-    所以沿着正梯度方向移动（能量增加 = reward增加）
-    
-    返回 trajectories: [B, num_steps+1, D] 和 scores: [B]（能量值，越高越好）
-    """
     model.eval()
     traj = [x0.detach().clone()]
     x = x0.detach().clone()
+    
+    # 统计信息用于Debug
+    total_movement = 0.0
+    
+    print(f"  [Traj Debug] Start generating: Batch={x0.shape[0]}, Steps={num_steps}, StepSize={step_size}")
 
     for step in range(num_steps):
         x = x.detach().requires_grad_(True)
         with torch.enable_grad():
             energy = model(x)
+            # sum() 是对的，并行计算所有样本梯度
             grad = torch.autograd.grad(energy.sum(), x, create_graph=False)[0]
         
-        # 梯度裁剪，防止梯度爆炸
-        grad_norm = torch.norm(grad, dim=-1, keepdim=True)
-        grad = grad / torch.clamp(grad_norm / grad_clip, min=1.0)
+        # --- 🔍 Debug: 查看原始梯度到底有多大 ---
+        raw_grad_norm = torch.norm(grad, dim=-1, keepdim=True)
+        avg_raw_norm = raw_grad_norm.mean().item()
         
-        # 沿着正梯度方向移动（能量增加 = reward增加）
-        x = x + step_size * grad
+        # --- 🚨 核心修改: 强制归一化 (Force Unit Vector) ---
+        # 无论梯度多小，我们都把它变成单位向量 (模长=1)
+        # 加上 1e-8 防止除以0
+        normalized_grad = grad / (raw_grad_norm + 1e-8)
         
-        # 检查NaN和Inf
+        # --- 🚨 核心修改: 强制移动 (Force Movement) ---
+        # 现在每一步的位移模长严格等于 step_size (例如 0.05)
+        # 没有任何 clamp 能阻挡它移动
+        update = step_size * normalized_grad
+        x = x + update
+        
+        # 统计第一步的情况，看看是不是真的动了
+        if step == 0:
+            actual_move = torch.norm(update, dim=-1).mean().item()
+            print(f"  [Traj Debug] Step 0 | Raw Grad Norm: {avg_raw_norm:.6f} | Actual Update Size: {actual_move:.6f}")
+            if actual_move < 1e-6:
+                print("  [Traj Debug] ⚠️ CRITICAL: Particle is NOT moving! Check step_size.")
+
+        # 检查NaN
         if torch.any(torch.isnan(x)) or torch.any(torch.isinf(x)):
-            print(f"Warning: NaN/Inf detected at step {step}, stopping trajectory")
+            print(f"  [Traj Debug] ⚠️ NaN/Inf detected at step {step}, stopping early.")
             break
             
         traj.append(x.detach())
 
+    # 计算总位移
+    final_displacement = torch.norm(traj[-1] - traj[0], dim=-1).mean().item()
+    print(f"  [Traj Debug] Final Avg Displacement: {final_displacement:.4f}")
+
     trajectories = torch.stack(traj, dim=1)
     with torch.no_grad():
-        # 能量值作为score（能量越高，reward越高）
         scores = model(trajectories[:, -1, :]).view(-1)
+    
     return trajectories, scores
 
 

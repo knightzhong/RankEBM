@@ -48,12 +48,32 @@ def train_cfm_step(model, trajectories, optimizer, device, weights=None):
         t_global = (k.unsqueeze(1) + alpha) / M
         x_t = (1 - alpha) * x_k + alpha * x_k_next
         # 目标速度：相邻点间的差值（已经是单位步长的速度）
-        v_target = (x_k_next - x_k)
+        v_target = (x_k_next - x_k) *M
         
         # 预测与优化
         v_pred = model(x_t, t_global, batch_x0)
-        # 计算加权 Loss
-        loss_elementwise = torch.mean((v_pred - v_target) ** 2, dim=-1)  # (B,)
+        
+        # 检查 NaN/Inf
+        if torch.any(torch.isnan(v_pred)) or torch.any(torch.isinf(v_pred)):
+            print(f"  [Warning] NaN/Inf in v_pred, skipping batch")
+            continue
+        if torch.any(torch.isnan(v_target)) or torch.any(torch.isinf(v_target)):
+            print(f"  [Warning] NaN/Inf in v_target, skipping batch")
+            continue
+        
+        # 🔑 核心修复：限制 v_pred 和 v_target 的范围，防止异常值导致 Loss 爆炸
+        # v_target 的典型模长约为 step_size * M = 0.05 * 100 = 5
+        # 设置一个合理的上界（比如 20）来 clamp 异常值
+        max_velocity = 20.0
+        v_pred = torch.clamp(v_pred, min=-max_velocity, max=max_velocity)
+        v_target = torch.clamp(v_target, min=-max_velocity, max=max_velocity)
+            
+        # 🔑 核心修复：使用 Huber Loss (Smooth L1) 代替 MSE
+        # Huber Loss 对大误差是线性的，对小误差是平方的，更鲁棒
+        # delta=1.0: 误差 < 1 时用 MSE，误差 > 1 时用 L1
+        loss_elementwise = torch.nn.functional.smooth_l1_loss(
+            v_pred, v_target, reduction='none', beta=1.0
+        ).mean(dim=-1)  # (B,)
         
         if weights is not None:
             # 加权平均
@@ -64,60 +84,62 @@ def train_cfm_step(model, trajectories, optimizer, device, weights=None):
         
         optimizer.zero_grad()
         loss.backward()
+        # 梯度裁剪（作为额外保险）
+        torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)
         optimizer.step()
         
         total_loss += loss.item()
         num_batches += 1
     
-    return total_loss / num_batches
-def train_cfm(model, trajectories, optimizer, device):
-    """
-    Phase 3: 训练条件流匹配
-    trajectories: numpy array [N, Steps+1, Dim]
-    """
-    model.train()
-    trajs = torch.FloatTensor(trajectories).to(device)
-    N, T, Dim = trajs.shape
-    M = T - 1 # 段数
+    return total_loss / max(num_batches, 1)
+# def train_cfm(model, trajectories, optimizer, device):
+#     """
+#     Phase 3: 训练条件流匹配
+#     trajectories: numpy array [N, Steps+1, Dim]
+#     """
+#     model.train()
+#     trajs = torch.FloatTensor(trajectories).to(device)
+#     N, T, Dim = trajs.shape
+#     M = T - 1 # 段数
     
-    print(f"[Flow] Start training on {N} trajectories...")
+#     print(f"[Flow] Start training on {N} trajectories...")
     
-    for epoch in range(Config.FM_EPOCHS):
-        perm = torch.randperm(N)
-        epoch_loss = 0
+#     for epoch in range(Config.FM_EPOCHS):
+#         perm = torch.randperm(N)
+#         epoch_loss = 0
         
-        for i in range(0, N, Config.FM_BATCH_SIZE):
-            indices = perm[i:i+Config.FM_BATCH_SIZE]
-            batch_traj = trajs[indices]
-            batch_x0 = batch_traj[:, 0, :]
+#         for i in range(0, N, Config.FM_BATCH_SIZE):
+#             indices = perm[i:i+Config.FM_BATCH_SIZE]
+#             batch_traj = trajs[indices]
+#             batch_x0 = batch_traj[:, 0, :]
             
-            # 随机采样时间段 k
-            k = torch.randint(0, M, (len(indices),)).to(device)
+#             # 随机采样时间段 k
+#             k = torch.randint(0, M, (len(indices),)).to(device)
             
-            # 获取 x_k, x_{k+1}
-            idx_range = torch.arange(len(indices))
-            x_k = batch_traj[idx_range, k, :]
-            x_k_next = batch_traj[idx_range, k+1, :]
+#             # 获取 x_k, x_{k+1}
+#             idx_range = torch.arange(len(indices))
+#             x_k = batch_traj[idx_range, k, :]
+#             x_k_next = batch_traj[idx_range, k+1, :]
             
-            # 线性插值
-            alpha = torch.rand(len(indices), 1).to(device)
-            t_global = (k.unsqueeze(1) + alpha) / M
-            x_t = (1 - alpha) * x_k + alpha * x_k_next
+#             # 线性插值
+#             alpha = torch.rand(len(indices), 1).to(device)
+#             t_global = (k.unsqueeze(1) + alpha) / M
+#             x_t = (1 - alpha) * x_k + alpha * x_k_next
             
-            # 目标速度：相邻点间的差值
-            v_target = (x_k_next - x_k)
+#             # 目标速度：相邻点间的差值
+#             v_target = (x_k_next - x_k)* M
             
-            # 预测与 Loss
-            v_pred = model(x_t, t_global, batch_x0)
-            loss = torch.mean((v_pred - v_target) ** 2)
+#             # 预测与 Loss
+#             v_pred = model(x_t, t_global, batch_x0)
+#             loss = torch.mean((v_pred - v_target) ** 2)
             
-            optimizer.zero_grad()
-            loss.backward()
-            optimizer.step()
-            epoch_loss += loss.item()
+#             optimizer.zero_grad()
+#             loss.backward()
+#             optimizer.step()
+#             epoch_loss += loss.item()
             
-        if (epoch + 1) % 20 == 0:
-            print(f"Epoch {epoch+1} | Loss: {epoch_loss / (N/Config.FM_BATCH_SIZE):.4f}")
+#         if (epoch + 1) % 20 == 0:
+#             print(f"Epoch {epoch+1} | Loss: {epoch_loss / (N/Config.FM_BATCH_SIZE):.4f}")
 
 def inference_ode(model, x_query, device, velocity_scale=2.0):
     """

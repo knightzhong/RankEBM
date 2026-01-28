@@ -33,7 +33,7 @@ class Config:
     PROXY_MAX_PAIRS = 8192
 
     # Proxy trajectory generation
-    PROXY_NUM_POINTS = 2048
+    PROXY_NUM_POINTS = 8192
     PROXY_TRAJ_STEPS = 100
     PROXY_STEP_SIZE = 0.01  # 减小步长从0.05到0.01，避免过度移动
 

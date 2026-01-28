@@ -10,7 +10,10 @@ model:
       hidden_dim: 1024
       ode_steps: 200
     optimizer:
-      lr: 0.001
+      lr: 0.00005
+  proxy:
+    trajectory:
+      step_size: 0.05
 
 training:
   batch_size: 64
