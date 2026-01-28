@@ -1,0 +1,20 @@
+seed: 42
+device: cuda
+
+task:
+  name: AntMorphology-Exact-v0
+
+model:
+  FM:
+    params:
+      hidden_dim: 1024
+      ode_steps: 200
+    optimizer:
+      lr: 0.001
+
+training:
+  batch_size: 64
+  n_epochs: 100
+
+testing:
+  num_candidates: 128

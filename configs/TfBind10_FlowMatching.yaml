@@ -1,0 +1,21 @@
+seed: 42
+device: cuda
+
+task:
+  name: TFBind10-Exact-v0
+
+model:
+  FM:
+    params:
+      hidden_dim: 1024
+      dropout: 0.15
+      ode_steps: 200
+    optimizer:
+      lr: 0.001
+
+training:
+  batch_size: 256
+  n_epochs: 150
+
+testing:
+  num_candidates: 128

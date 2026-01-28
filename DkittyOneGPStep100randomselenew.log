@@ -1,0 +1,1006 @@
+nohup: 忽略输入
+=== GGFM with Rank-Conditioned EBM Proxy: DKittyMorphology-Exact-v0 ===
+[Config] Using: configs/Dkitty.yaml
+Loading task: DKittyMorphology-Exact-v0...
+[数据编码] 连续任务：直接使用原始数据
+=== Training: Rank-Conditioned EBM Proxy (200 Epochs) ===
+[Proxy] Epoch 2/200 | Loss: 24.4399 | EBM: 23.0500 | Rank: 0.4422 | Smooth: 0.0344
+[Proxy] Epoch 4/200 | Loss: 22.2932 | EBM: 22.3863 | Rank: 0.2194 | Smooth: 0.0727
+[Proxy] Epoch 6/200 | Loss: 21.3931 | EBM: 18.9992 | Rank: 0.3979 | Smooth: 0.0865
+[Proxy] Epoch 8/200 | Loss: 20.8443 | EBM: 20.2544 | Rank: 1.3360 | Smooth: 0.0924
+[Proxy] Epoch 10/200 | Loss: 20.4122 | EBM: 18.3407 | Rank: 0.6954 | Smooth: 0.0820
+[Proxy] Epoch 12/200 | Loss: 20.0091 | EBM: 21.1856 | Rank: 0.4444 | Smooth: 0.0822
+[Proxy] Epoch 14/200 | Loss: 19.6984 | EBM: 18.3498 | Rank: 0.8394 | Smooth: 0.0838
+[Proxy] Epoch 16/200 | Loss: 19.4357 | EBM: 17.2059 | Rank: 0.4904 | Smooth: 0.0898
+[Proxy] Epoch 18/200 | Loss: 19.1587 | EBM: 17.3849 | Rank: 0.2286 | Smooth: 0.0936
+[Proxy] Epoch 20/200 | Loss: 18.9173 | EBM: 16.7096 | Rank: 0.2880 | Smooth: 0.0820
+[Proxy] Epoch 22/200 | Loss: 19.0036 | EBM: 18.4289 | Rank: 0.8121 | Smooth: 0.1514
+[Proxy] Epoch 24/200 | Loss: 18.6379 | EBM: 16.5498 | Rank: 0.2550 | Smooth: 0.0871
+[Proxy] Epoch 26/200 | Loss: 18.5870 | EBM: 16.2936 | Rank: 0.3916 | Smooth: 0.0743
+[Proxy] Epoch 28/200 | Loss: 18.5043 | EBM: 18.3403 | Rank: 0.4373 | Smooth: 0.1043
+[Proxy] Epoch 30/200 | Loss: 18.4590 | EBM: 17.6811 | Rank: 0.4828 | Smooth: 0.1627
+[Proxy] Epoch 32/200 | Loss: 18.5283 | EBM: 17.9963 | Rank: 0.5983 | Smooth: 0.0992
+[Proxy] Epoch 34/200 | Loss: 18.4243 | EBM: 18.3387 | Rank: 0.4739 | Smooth: 0.0690
+[Proxy] Epoch 36/200 | Loss: 18.2083 | EBM: 17.6303 | Rank: 0.4499 | Smooth: 0.1807
+[Proxy] Epoch 38/200 | Loss: 18.1222 | EBM: 18.8837 | Rank: 0.6543 | Smooth: 0.0950
+[Proxy] Epoch 40/200 | Loss: 17.9945 | EBM: 17.1887 | Rank: 0.5194 | Smooth: 0.0785
+[Proxy] Epoch 42/200 | Loss: 18.0366 | EBM: 18.0059 | Rank: 0.8972 | Smooth: 0.1259
+[Proxy] Epoch 44/200 | Loss: 17.8720 | EBM: 15.8172 | Rank: 0.2151 | Smooth: 0.1009
+[Proxy] Epoch 46/200 | Loss: 17.9877 | EBM: 17.4443 | Rank: 0.3243 | Smooth: 0.1796
+[Proxy] Epoch 48/200 | Loss: 17.8397 | EBM: 16.9724 | Rank: 0.3681 | Smooth: 0.1132
+[Proxy] Epoch 50/200 | Loss: 17.8110 | EBM: 16.3844 | Rank: 0.2997 | Smooth: 0.1476
+[Proxy] Epoch 52/200 | Loss: 17.7560 | EBM: 17.5795 | Rank: 0.6325 | Smooth: 0.0875
+[Proxy] Epoch 54/200 | Loss: 17.6720 | EBM: 17.2009 | Rank: 0.1832 | Smooth: 0.1089
+[Proxy] Epoch 56/200 | Loss: 17.6228 | EBM: 17.5353 | Rank: 0.3149 | Smooth: 0.1548
+[Proxy] Epoch 58/200 | Loss: 17.7149 | EBM: 16.8747 | Rank: 0.7515 | Smooth: 0.1252
+[Proxy] Epoch 60/200 | Loss: 17.5576 | EBM: 16.9637 | Rank: 0.2421 | Smooth: 0.0574
+[Proxy] Epoch 62/200 | Loss: 17.5350 | EBM: 15.8558 | Rank: 0.3167 | Smooth: 0.1204
+[Proxy] Epoch 64/200 | Loss: 17.5103 | EBM: 16.5522 | Rank: 0.6674 | Smooth: 0.0616
+[Proxy] Epoch 66/200 | Loss: 17.4738 | EBM: 17.3045 | Rank: 0.4297 | Smooth: 0.0854
+[Proxy] Epoch 68/200 | Loss: 17.4431 | EBM: 17.3490 | Rank: 0.3828 | Smooth: 0.1947
+[Proxy] Epoch 70/200 | Loss: 17.4012 | EBM: 16.8661 | Rank: 0.2400 | Smooth: 0.0542
+[Proxy] Epoch 72/200 | Loss: 17.4997 | EBM: 16.3159 | Rank: 1.0731 | Smooth: 0.0996
+[Proxy] Epoch 74/200 | Loss: 17.3854 | EBM: 15.1822 | Rank: 0.2633 | Smooth: 0.1401
+[Proxy] Epoch 76/200 | Loss: 17.2970 | EBM: 16.7868 | Rank: 0.2281 | Smooth: 0.0574
+[Proxy] Epoch 78/200 | Loss: 17.3498 | EBM: 17.6274 | Rank: 0.1734 | Smooth: 0.0655
+[Proxy] Epoch 80/200 | Loss: 17.2590 | EBM: 15.7014 | Rank: 0.3385 | Smooth: 0.1063
+[Proxy] Epoch 82/200 | Loss: 17.1723 | EBM: 16.2429 | Rank: 0.2521 | Smooth: 0.0885
+[Proxy] Epoch 84/200 | Loss: 17.1510 | EBM: 15.0652 | Rank: 0.4755 | Smooth: 0.0613
+[Proxy] Epoch 86/200 | Loss: 17.1447 | EBM: 16.2446 | Rank: 0.2080 | Smooth: 0.1283
+[Proxy] Epoch 88/200 | Loss: 17.1412 | EBM: 16.1928 | Rank: 0.3036 | Smooth: 0.0930
+[Proxy] Epoch 90/200 | Loss: 17.1658 | EBM: 17.0174 | Rank: 0.5070 | Smooth: 0.1316
+[Proxy] Epoch 92/200 | Loss: 17.1693 | EBM: 15.8714 | Rank: 0.3469 | Smooth: 0.0622
+[Proxy] Epoch 94/200 | Loss: 17.0612 | EBM: 15.3766 | Rank: 0.3410 | Smooth: 0.0662
+[Proxy] Epoch 96/200 | Loss: 17.0183 | EBM: 15.0458 | Rank: 0.2139 | Smooth: 0.0284
+[Proxy] Epoch 98/200 | Loss: 17.0267 | EBM: 16.1621 | Rank: 0.2517 | Smooth: 0.0575
+[Proxy] Epoch 100/200 | Loss: 16.9572 | EBM: 16.1112 | Rank: 0.4408 | Smooth: 0.1291
+[Proxy] Epoch 102/200 | Loss: 16.9666 | EBM: 15.6869 | Rank: 0.2642 | Smooth: 0.1139
+[Proxy] Epoch 104/200 | Loss: 16.9719 | EBM: 17.0308 | Rank: 0.2467 | Smooth: 0.0537
+[Proxy] Epoch 106/200 | Loss: 16.8789 | EBM: 17.1366 | Rank: 0.4360 | Smooth: 0.2008
+[Proxy] Epoch 108/200 | Loss: 16.8521 | EBM: 16.8188 | Rank: 0.2685 | Smooth: 0.2378
+[Proxy] Epoch 110/200 | Loss: 16.8650 | EBM: 16.1753 | Rank: 0.3815 | Smooth: 0.0600
+[Proxy] Epoch 112/200 | Loss: 16.8457 | EBM: 16.7567 | Rank: 0.1839 | Smooth: 0.0645
+[Proxy] Epoch 114/200 | Loss: 16.7620 | EBM: 15.7449 | Rank: 0.3282 | Smooth: 0.1324
+[Proxy] Epoch 116/200 | Loss: 16.7619 | EBM: 15.5729 | Rank: 0.2510 | Smooth: 0.0588
+[Proxy] Epoch 118/200 | Loss: 16.7592 | EBM: 17.2391 | Rank: 0.4864 | Smooth: 0.1231
+[Proxy] Epoch 120/200 | Loss: 16.7175 | EBM: 17.5010 | Rank: 0.2854 | Smooth: 0.1084
+[Proxy] Epoch 122/200 | Loss: 16.7312 | EBM: 15.8174 | Rank: 0.1976 | Smooth: 0.0664
+[Proxy] Epoch 124/200 | Loss: 16.6298 | EBM: 16.1128 | Rank: 0.3601 | Smooth: 0.1758
+[Proxy] Epoch 126/200 | Loss: 16.6506 | EBM: 15.5936 | Rank: 0.4158 | Smooth: 0.0448
+[Proxy] Epoch 128/200 | Loss: 16.5693 | EBM: 15.4369 | Rank: 0.3815 | Smooth: 0.2393
+[Proxy] Epoch 130/200 | Loss: 16.6405 | EBM: 16.7146 | Rank: 0.5947 | Smooth: 0.0934
+[Proxy] Epoch 132/200 | Loss: 16.5437 | EBM: 15.2969 | Rank: 0.4580 | Smooth: 0.1442
+[Proxy] Epoch 134/200 | Loss: 16.5153 | EBM: 15.1776 | Rank: 0.3562 | Smooth: 0.1115
+[Proxy] Epoch 136/200 | Loss: 16.5204 | EBM: 15.0516 | Rank: 0.3288 | Smooth: 0.1453
+[Proxy] Epoch 138/200 | Loss: 16.4577 | EBM: 15.7144 | Rank: 0.2437 | Smooth: 0.1154
+[Proxy] Epoch 140/200 | Loss: 16.4463 | EBM: 16.4458 | Rank: 0.4064 | Smooth: 0.1723
+[Proxy] Epoch 142/200 | Loss: 16.4349 | EBM: 16.8769 | Rank: 0.3552 | Smooth: 0.1715
+[Proxy] Epoch 144/200 | Loss: 16.5082 | EBM: 16.5457 | Rank: 0.2867 | Smooth: 0.1281
+[Proxy] Epoch 146/200 | Loss: 16.4499 | EBM: 16.5153 | Rank: 0.2520 | Smooth: 0.1259
+[Proxy] Epoch 148/200 | Loss: 16.3557 | EBM: 14.4218 | Rank: 0.2544 | Smooth: 0.0364
+[Proxy] Epoch 150/200 | Loss: 16.3362 | EBM: 14.7037 | Rank: 0.3089 | Smooth: 0.0852
+[Proxy] Epoch 152/200 | Loss: 16.3275 | EBM: 15.7559 | Rank: 0.2894 | Smooth: 0.1621
+[Proxy] Epoch 154/200 | Loss: 16.3286 | EBM: 15.1092 | Rank: 0.3580 | Smooth: 0.0838
+[Proxy] Epoch 156/200 | Loss: 16.2618 | EBM: 16.8419 | Rank: 0.2028 | Smooth: 0.1159
+[Proxy] Epoch 158/200 | Loss: 16.2428 | EBM: 16.2317 | Rank: 0.2687 | Smooth: 0.1785
+[Proxy] Epoch 160/200 | Loss: 16.2408 | EBM: 14.3722 | Rank: 0.2472 | Smooth: 0.2640
+[Proxy] Epoch 162/200 | Loss: 16.2777 | EBM: 17.2597 | Rank: 0.2748 | Smooth: 0.2735
+[Proxy] Epoch 164/200 | Loss: 16.2023 | EBM: 14.5632 | Rank: 0.2124 | Smooth: 0.0937
+[Proxy] Epoch 166/200 | Loss: 16.1724 | EBM: 15.4514 | Rank: 0.2730 | Smooth: 0.1237
+[Proxy] Epoch 168/200 | Loss: 16.1308 | EBM: 15.1168 | Rank: 0.2807 | Smooth: 0.1230
+[Proxy] Epoch 170/200 | Loss: 16.1525 | EBM: 17.3653 | Rank: 0.2784 | Smooth: 0.1496
+[Proxy] Epoch 172/200 | Loss: 16.0776 | EBM: 14.2567 | Rank: 0.2882 | Smooth: 0.1484
+[Proxy] Epoch 174/200 | Loss: 16.0905 | EBM: 16.0975 | Rank: 0.2115 | Smooth: 0.1415
+[Proxy] Epoch 176/200 | Loss: 15.9809 | EBM: 14.7725 | Rank: 0.3052 | Smooth: 0.0905
+[Proxy] Epoch 178/200 | Loss: 16.0790 | EBM: 16.4228 | Rank: 0.2456 | Smooth: 0.2945
+[Proxy] Epoch 180/200 | Loss: 15.9732 | EBM: 15.7172 | Rank: 0.1939 | Smooth: 0.1638
+[Proxy] Epoch 182/200 | Loss: 15.9802 | EBM: 15.4822 | Rank: 0.2082 | Smooth: 0.1430
+[Proxy] Epoch 184/200 | Loss: 15.9275 | EBM: 15.7777 | Rank: 0.1847 | Smooth: 0.1589
+[Proxy] Epoch 186/200 | Loss: 15.9928 | EBM: 16.6252 | Rank: 0.2117 | Smooth: 0.1326
+[Proxy] Epoch 188/200 | Loss: 15.9238 | EBM: 14.9369 | Rank: 0.2580 | Smooth: 0.0940
+[Proxy] Epoch 190/200 | Loss: 15.9632 | EBM: 16.1771 | Rank: 0.2826 | Smooth: 0.1036
+[Proxy] Epoch 192/200 | Loss: 15.8384 | EBM: 14.8703 | Rank: 0.2309 | Smooth: 0.1789
+[Proxy] Epoch 194/200 | Loss: 15.9097 | EBM: 15.4268 | Rank: 0.1987 | Smooth: 0.1018
+[Proxy] Epoch 196/200 | Loss: 15.8674 | EBM: 14.8023 | Rank: 0.2267 | Smooth: 0.1579
+[Proxy] Epoch 198/200 | Loss: 15.8297 | EBM: 14.9137 | Rank: 0.2074 | Smooth: 0.1091
+[Proxy] Epoch 200/200 | Loss: 15.8724 | EBM: 16.0546 | Rank: 0.3983 | Smooth: 0.1614
+
+[Proxy Validation] Checking proxy model quality...
+  Spearman correlation (proxy vs true): 0.9490
+
+[Proxy Validation] Checking proxy model quality...
+  Rank correlation: 0.9466 (closer to 1.0 is better)
+  Energy range: [-9.27, 8.22]
+  Y range: [-1.99, 0.93]
+=== Training: Proxy Trajectory Sampling (100 Epochs) ===
+每个 Epoch 采样 2048 条代理轨迹用于 Flow Matching
+
+=== Epoch 1/100 ===
+  [Rank Weight] Min: 0.1571 | Max: 3.1562
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
+Epoch 1/100 | Loss: 0.0002 | Trajs: 2048
+
+=== Epoch 2/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 2/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 3/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
+Epoch 3/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 4/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 4/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 5/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
+Epoch 5/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 6/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
+Epoch 6/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 7/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 7/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 8/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 8/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 9/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 9/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 10/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 10/100 | Loss: 0.0000 | Trajs: 2048
+  [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_10.pt
+
+=== Epoch 11/100 ===
+  [Rank Weight] Min: 0.1571 | Max: 3.1562
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
+Epoch 11/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 12/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 12/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 13/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
+Epoch 13/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 14/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
+Epoch 14/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 15/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
+Epoch 15/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 16/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
+Epoch 16/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 17/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.19s | Epoch总计: 0.58s
+Epoch 17/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 18/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 18/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 19/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 19/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 20/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 20/100 | Loss: 0.0000 | Trajs: 2048
+  [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_20.pt
+
+=== Epoch 21/100 ===
+  [Rank Weight] Min: 0.1571 | Max: 3.1562
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 21/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 22/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 22/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 23/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 23/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 24/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 24/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 25/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.39s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 25/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 26/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 26/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 27/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 27/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 28/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 28/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 29/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 29/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 30/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 30/100 | Loss: 0.0000 | Trajs: 2048
+  [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_30.pt
+
+=== Epoch 31/100 ===
+  [Rank Weight] Min: 0.1571 | Max: 3.1562
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.48s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.69s
+Epoch 31/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 32/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 32/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 33/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 33/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 34/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 34/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 35/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 35/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 36/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 36/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 37/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 37/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 38/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 38/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 39/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 39/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 40/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
+Epoch 40/100 | Loss: 0.0000 | Trajs: 2048
+  [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_40.pt
+
+=== Epoch 41/100 ===
+  [Rank Weight] Min: 0.1571 | Max: 3.1562
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 41/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 42/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 42/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 43/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 43/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 44/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 44/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 45/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 45/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 46/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 46/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 47/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 47/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 48/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 48/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 49/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 49/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 50/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 50/100 | Loss: 0.0000 | Trajs: 2048
+  [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_50.pt
+
+=== Epoch 51/100 ===
+  [Rank Weight] Min: 0.1571 | Max: 3.1562
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 51/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 52/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 52/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 53/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 53/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 54/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 54/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 55/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 55/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 56/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 56/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 57/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 57/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 58/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 58/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 59/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 59/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 60/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 60/100 | Loss: 0.0000 | Trajs: 2048
+  [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_60.pt
+
+=== Epoch 61/100 ===
+  [Rank Weight] Min: 0.1571 | Max: 3.1562
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 61/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 62/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 62/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 63/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 63/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 64/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 64/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 65/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 65/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 66/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 66/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 67/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.19s | Epoch总计: 0.59s
+Epoch 67/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 68/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 68/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 69/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 69/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 70/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 70/100 | Loss: 0.0000 | Trajs: 2048
+  [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_70.pt
+
+=== Epoch 71/100 ===
+  [Rank Weight] Min: 0.1571 | Max: 3.1562
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 71/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 72/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 72/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 73/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 73/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 74/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.19s | Epoch总计: 0.59s
+Epoch 74/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 75/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 75/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 76/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 76/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 77/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 77/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 78/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 78/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 79/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 79/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 80/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 80/100 | Loss: 0.0000 | Trajs: 2048
+  [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_80.pt
+
+=== Epoch 81/100 ===
+  [Rank Weight] Min: 0.1571 | Max: 3.1562
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.39s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.59s
+Epoch 81/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 82/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 82/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 83/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 83/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 84/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 84/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 85/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 85/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 86/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 86/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 87/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 87/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 88/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 88/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 89/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.58s
+Epoch 89/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 90/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
+Epoch 90/100 | Loss: 0.0000 | Trajs: 2048
+  [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_90.pt
+
+=== Epoch 91/100 ===
+  [Rank Weight] Min: 0.1571 | Max: 3.1562
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.39s
+  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.58s
+Epoch 91/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 92/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
+Epoch 92/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 93/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
+Epoch 93/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 94/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
+Epoch 94/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 95/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
+Epoch 95/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 96/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.58s
+Epoch 96/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 97/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
+Epoch 97/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 98/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.18s | Epoch总计: 0.57s
+Epoch 98/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 99/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
+Epoch 99/100 | Loss: 0.0000 | Trajs: 2048
+
+=== Epoch 100/100 ===
+Generated 2048 trajectories from proxy
+  [⏱️ Time] 轨迹采样: 0.38s
+  [⏱️ Time] 训练: 0.17s | Epoch总计: 0.57s
+Epoch 100/100 | Loss: 0.0000 | Trajs: 2048
+  [💾 Checkpoint] Saved to checkpoints/cfm_model_epoch_100.pt
+
+[💾 Final Model] Saved to checkpoints/cfm_model_final.pt
+
+=== SOTA Evaluation (Highest-point, Q=128) ===
+Selected 128 highest samples as starting points
+Starting scores (normalized): mean=0.9310, max=0.9342
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+WARNING:root:[-0.  1.] or [0. 0.] is all 0s; this may be normal during initialization.
+
+[Result] Final scores distribution (raw):
+  Max: 271.3703 | Mean: 200.5542
+------------------------------------------------------------
+Normalized 100th Percentile (Max):      0.943064
+Normalized 80th Percentile:             0.889395
+Normalized 50th Percentile (Median):    0.883410
+------------------------------------------------------------
